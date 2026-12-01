@@ -1,0 +1,21 @@
+Windows Registry Editor Version 5.00
+
+; 1. 核心：把 CLSID 映射到你的 gvimext.dll（Scoop 默认经常漏掉这一步）
+[HKEY_CLASSES_ROOT\CLSID\{51eee242-ad87-11d3-9c1e-0090278bbd99}]
+@="Vim Shell Extension"
+
+[HKEY_CLASSES_ROOT\CLSID\{51eee242-ad87-11d3-9c1e-0090278bbd99}\InProcServer32]
+@="$vext"
+"ThreadingModel"="Apartment"
+
+; 2. 核心：gvimext.dll 内部会读取这个键来寻找 gvim.exe（没有这个键，菜单会拒绝显示）
+[HKEY_LOCAL_MACHINE\SOFTWARE\Vim\Gvim]
+"path"="$vim"
+
+; 3. 绑定到所有文件的右键菜单
+[HKEY_CLASSES_ROOT\*\shellex\ContextMenuHandlers\gvim]
+@="{51eee242-ad87-11d3-9c1e-0090278bbd99}"
+
+; 4. 将组件加入系统安全批准列表
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved]
+"{51eee242-ad87-11d3-9c1e-0090278bbd99}"="Vim Shell Extension"
