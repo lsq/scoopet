@@ -1,5 +1,5 @@
 {
-    "version": "29.6.0.0",
+    "version": "29.9.1.0",
     "homepage": "https://www.viber.com/",
     "description": "A freenium service that allows for secure calls and messages to anyone, anywhere.",
     "license": {
@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://download.cdn.viber.com/desktop/windows/ViberSetup.exe",
-            "hash": "347478a80a25012adfd25552ea22b611128e1d4c7bd4aa69f79a399d18fa64f6"
+            "hash": "97842f88a7699193434a319c1e976a99e64c7c581197d5646f90941e27fe75de"
         }
     },
     "pre_install": [
