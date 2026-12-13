@@ -1,12 +1,12 @@
 {
-    "version": "5504",
+    "version": "5536",
     "description": "Multi-document editor",
     "homepage": "https://apps.kde.org/konsole",
     "license": "LGPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/utilities/konsole/master/windows/konsole-master-5504-windows-cl-msvc2022-x86_64.7z",
-            "hash": "3a3b65bb32d4a762315d585af027b2c0c832123d9d684752e86bb579f67ecbb5"
+            "url": "https://cdn.kde.org/ci-builds/utilities/konsole/master/windows/konsole-master-5536-windows-cl-msvc2022-x86_64.7z",
+            "hash": "b9ba3c8f805b51db62f0221f95775afa2819cb22e589c70775d77c9e17b3d087"
         }
     },
     "bin": [
