@@ -1,16 +1,16 @@
 {
-    "version": "0.84.2",
+    "version": "0.86.0",
     "description": "A cross-platform, multi-language package manager and workflow tool built on the foundation of the conda ecosystem.",
     "homepage": "https://pixi.sh",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/prefix-dev/pixi/releases/download/v0.84.2/pixi-x86_64-pc-windows-msvc.zip",
-            "hash": "aa4f02efac31566176d639007e65a36740aa7b56c22673c44ecfd2611e7a6b2c"
+            "url": "https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-pc-windows-msvc.zip",
+            "hash": "55da369cbc62518294ac73b182edf7f80ac55d9742e87a90ea6166572d61770c"
         },
         "arm64": {
-            "url": "https://github.com/prefix-dev/pixi/releases/download/v0.84.2/pixi-aarch64-pc-windows-msvc.zip",
-            "hash": "2c8d16e4f1a3600e587c0157ddb25f9a046b41da275e2125f0384e94841a45e6"
+            "url": "https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-pc-windows-msvc.zip",
+            "hash": "0c8547dc7f25fab94e755a0f61274d620a8f93f6bf208636d65310a136bdcd40"
         }
     },
     "bin": "pixi.exe",
