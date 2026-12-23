@@ -48,7 +48,7 @@
             "if ($matchStr.Success) {",
             "	$dirUrl= $matchStr.Groups[1].Value",
             "   $resJsonObj = bash $script_lz -u $dirUrl | ConvertFrom-Json",
-            "   if ($resJsonObj.code -ne 200) { throw $result.msg }",
+            "   if ($resJsonObj.code -ne 200) { echo $result.msg }",
             "	#$req = $apiUrl + $dirUrl",
             "	#$resJsonObj = Invoke-RestMethod $req",
             "	if ($resJsonObj.code -eq 200) {",
