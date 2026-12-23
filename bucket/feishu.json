@@ -1,5 +1,5 @@
 {
-    "version": "8.10.10",
+    "version": "8.12.7",
     "homepage": "https://feishu.cn/",
     "description": "AI 时代先进生产力平台",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://lf6-ug-sign.feishucdn.com/ee-appcenter/721eb8c5/Feishu-win32_x64-8.10.10-signed.exe#/dl.7z",
-            "hash": "md5:48c24027d02e942d9984f549f542a924"
+            "url": "https://lf6-ug-sign.feishucdn.com/ee-appcenter/8b47b11c/Feishu-win32_x64-8.12.7-signed.exe#/dl.7z",
+            "hash": "md5:e9f95149014fffb5fd8f4a63b6f8234c"
         },
         "32bit": {
-            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/721eb8c5/Feishu-win32_ia32-8.10.10-signed.exe#/dl.7z",
-            "hash": "md5:48c24027d02e942d9984f549f542a924"
+            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/8b47b11c/Feishu-win32_ia32-8.12.7-signed.exe#/dl.7z",
+            "hash": "md5:e9f95149014fffb5fd8f4a63b6f8234c"
         }
     },
     "extract_to": "app",
