@@ -1,5 +1,5 @@
 {
-    "version": "9.2.1514",
+    "version": "9.2.1571",
     "description": "A highly configurable text editor for efficiently creating and changing any kind of text.",
     "homepage": "https://www.vim.org",
     "license": "Vim",
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lsq/vim-mingw64-installer/releases/download/9.2.1514/gvim_9.2.1514_x86_64.zip",
-            "hash": "213fbd084b1bca8723e5968431e43376866f479fb54586e3d2cc4c792f1524ee"
+            "url": "https://github.com/lsq/vim-mingw64-installer/releases/download/9.2.1571/gvim_9.2.1571_x86_64.zip",
+            "hash": "efd193dccffe25a490953c16733ded68580626125e4e737bfd926f5ed9188440"
         }
     },
     "extract_dir": "vim\\vim92",
