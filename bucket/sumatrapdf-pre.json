@@ -1,12 +1,12 @@
 {
-    "version": "3.7.26233",
+    "version": "3.7.26274",
     "description": "PDF and eBook reader",
     "homepage": "https://www.sumatrapdfreader.org/free-pdf-reader",
     "license": "GPL-3.0-only,BSD-2-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://www.sumatrapdfreader.org/dl/prerel/26233/SumatraPDF-prerel-64-install.exe",
-            "hash": "dcd3b67bd678a1c8ac4fea75c90ed00da958a205713ca8be98b9b08e9dceb3e5"
+            "url": "https://www.sumatrapdfreader.org/dl/prerel/26274/SumatraPDF-prerel-64-install.exe",
+            "hash": "32be36b3f499e7f0f0bec974b16e080ab6976da6a9acc6de0e0f70ac70c9a1bb"
         }
     },
     "installer": {
