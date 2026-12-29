@@ -24,7 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v$version/music-dl-desktop-go_windows_amd64.zip"
+                "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v$version/music-dl-desktop-rust-windows_amd64.zip"
             }
         },
         "hash": {
