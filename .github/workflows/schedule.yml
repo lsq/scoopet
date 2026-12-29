@@ -1,5 +1,8 @@
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'bucket/*.json'
   schedule:
     # run every 12 hours
     - cron: "20 */12 * * *"
