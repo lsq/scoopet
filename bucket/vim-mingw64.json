@@ -1,5 +1,5 @@
 {
-    "version": "9.2.1605",
+    "version": "9.2.1627",
     "description": "A highly configurable text editor for efficiently creating and changing any kind of text.",
     "homepage": "https://www.vim.org",
     "license": "Vim",
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lsq/vim-mingw64-installer/releases/download/9.2.1605/gvim_9.2.1605_x86_64.zip",
-            "hash": "47631c01539b6a7bad4af1c942bc74c30d3fe255ffd95f94ee48f0b763bbbe59"
+            "url": "https://github.com/lsq/vim-mingw64-installer/releases/download/9.2.1627/gvim_9.2.1627_x86_64.zip",
+            "hash": "4db6d009f462de6743bf0c68195944d28f53ea7a457589afe35ecdb0fe76ba0d"
         }
     },
     "extract_dir": "vim\\vim92",
