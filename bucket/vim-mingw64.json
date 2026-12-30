@@ -14,6 +14,9 @@
         }
     },
     "extract_dir": "vim\\vim92",
+    "pre_uninstall": [
+        "Rename-Item \"$dir\\gvimext.dll\" \"$dir\\gvimext.dll.old\""
+    ],
     "post_install": [
         "Remove-Item \"$dir\\`$*\", \"$dir\\uninstal.*\", \"$dir\\install.exe\" -Recurse",
         "'install-context.reg', 'uninstall-context.reg', 'GvimExt.reg' | ForEach-Object {",
