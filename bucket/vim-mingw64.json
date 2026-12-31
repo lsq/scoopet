@@ -1,5 +1,5 @@
 {
-    "version": "9.2.1627",
+    "version": "9.2.1646",
     "description": "A highly configurable text editor for efficiently creating and changing any kind of text.",
     "homepage": "https://www.vim.org",
     "license": "Vim",
@@ -9,14 +9,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lsq/vim-mingw64-installer/releases/download/9.2.1627/gvim_9.2.1627_x86_64.zip",
-            "hash": "4db6d009f462de6743bf0c68195944d28f53ea7a457589afe35ecdb0fe76ba0d"
+            "url": "https://github.com/lsq/vim-mingw64-installer/releases/download/9.2.1646/gvim_9.2.1646_x86_64.zip",
+            "hash": "8e37225261129f95eff71692a2bc085ef41f2c8c5605c28fe0e8860856afb21f"
         }
     },
     "extract_dir": "vim\\vim92",
-    "pre_uninstall": [
-        "Rename-Item \"$dir\\gvimext.dll\" \"$dir\\gvimext.dll.old\""
-    ],
+    "pre_uninstall": "Rename-Item \"$dir\\gvimext.dll\" \"$dir\\gvimext.dll.old\"",
     "post_install": [
         "Remove-Item \"$dir\\`$*\", \"$dir\\uninstal.*\", \"$dir\\install.exe\" -Recurse",
         "'install-context.reg', 'uninstall-context.reg', 'GvimExt.reg' | ForEach-Object {",
