@@ -1,12 +1,12 @@
 {
-    "version": "2.27.1",
+    "version": "2.27.2",
     "description": "A reasonably complete and well-tested golang port of httpbin, with zero dependencies outside the go stdlib.",
     "homepage": "https://github.com/mccutchen/go-httpbin",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mccutchen/go-httpbin/releases/download/v2.27.1/go-httpbin-windows-amd64.zip",
-            "hash": "9c90d263c97698537f5c430ad2bf476ee603b6783d63af7e2dd18e17dc097594"
+            "url": "https://github.com/mccutchen/go-httpbin/releases/download/v2.27.2/go-httpbin-windows-amd64.zip",
+            "hash": "92288326753b988f3ec798bf0cf5b4b22e78d9ecdb2438990fce08a7e583a679"
         }
     },
     "pre_install": "#if (!(Test-Path -Path \"$persist_dir\\data\\downloads\")) { New-Item -Path \"$dir\\data\\downloads\" -ItemType directory | Out-Null }",
